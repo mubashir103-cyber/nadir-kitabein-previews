@@ -1,11 +1,4 @@
 {
- "india-and-its-native-princes": [
-  "drawable:princes_preview_1",
-  "drawable:princes_preview_2",
-  "drawable:princes_preview_3",
-  "drawable:princes_preview_4",
-  "drawable:princes_preview_5"
- ],
  "a-brief-history-of-ancient-and-modern-india": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/a-brief-history-of-ancient-and-modern-india/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/a-brief-history-of-ancient-and-modern-india/p2.jpg",
@@ -89,6 +82,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/campaigns-on-the-north-west-frontier-2/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/campaigns-on-the-north-west-frontier-2/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/campaigns-on-the-north-west-frontier-2/p5.jpg"
+ ],
+ "collection-of-photographs-of-egypt-and-nubia": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/collection-of-photographs-of-egypt-and-nubia/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/collection-of-photographs-of-egypt-and-nubia/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/collection-of-photographs-of-egypt-and-nubia/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/collection-of-photographs-of-egypt-and-nubia/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/collection-of-photographs-of-egypt-and-nubia/p5.jpg"
  ],
  "cutch-or-random-sketches-of-western-india": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/cutch-or-random-sketches-of-western-india/p1.jpg",
@@ -202,12 +202,26 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/images-of-india/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/images-of-india/p5.jpg"
  ],
+ "in-southern-india-a-visit-to-some-of-the-chief-mission-stations-in-the-madras-presidency": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/in-southern-india-a-visit-to-some-of-the-chief-mission-stations-in-the-madras-presidency/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/in-southern-india-a-visit-to-some-of-the-chief-mission-stations-in-the-madras-presidency/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/in-southern-india-a-visit-to-some-of-the-chief-mission-stations-in-the-madras-presidency/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/in-southern-india-a-visit-to-some-of-the-chief-mission-stations-in-the-madras-presidency/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/in-southern-india-a-visit-to-some-of-the-chief-mission-stations-in-the-madras-presidency/p5.jpg"
+ ],
  "india": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p2.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p5.jpg"
+ ],
+ "india-and-its-native-princes": [
+  "drawable:princes_preview_1",
+  "drawable:princes_preview_2",
+  "drawable:princes_preview_3",
+  "drawable:princes_preview_4",
+  "drawable:princes_preview_5"
  ],
  "india-in-1932": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india-in-1932/p1.jpg",
@@ -580,6 +594,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-durbar/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-durbar/p5.jpg"
  ],
+ "the-gateway-to-the-sahara-observations-and-experiences-in-tripoli": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p5.jpg"
+ ],
  "the-great-life-photographers": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-great-life-photographers/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-great-life-photographers/p2.jpg",
@@ -629,6 +650,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-kangra-earthquake-of-4th-april-1905/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-kangra-earthquake-of-4th-april-1905/p5.jpg"
  ],
+ "the-land-of-israel-collection-of-one-hundred-views-taken-from-nature-in-syria-and-palestine": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-land-of-israel-collection-of-one-hundred-views-taken-from-nature-in-syria-and-palestine/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-land-of-israel-collection-of-one-hundred-views-taken-from-nature-in-syria-and-palestine/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-land-of-israel-collection-of-one-hundred-views-taken-from-nature-in-syria-and-palestine/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-land-of-israel-collection-of-one-hundred-views-taken-from-nature-in-syria-and-palestine/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-land-of-israel-collection-of-one-hundred-views-taken-from-nature-in-syria-and-palestine/p5.jpg"
+ ],
  "the-oriental-annual-or-scenes-in-india": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-oriental-annual-or-scenes-in-india/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-oriental-annual-or-scenes-in-india/p2.jpg",
@@ -664,6 +692,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-romance-of-the-indian-frontiers/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-romance-of-the-indian-frontiers/p5.jpg"
  ],
+ "the-royal-tour-in-india": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-royal-tour-in-india/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-royal-tour-in-india/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-royal-tour-in-india/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-royal-tour-in-india/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-royal-tour-in-india/p5.jpg"
+ ],
  "the-splendour-that-was-ind": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-splendour-that-was-ind/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-splendour-that-was-ind/p2.jpg",
@@ -691,6 +726,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/tours-in-upper-india-and-in-parts-of-the-himalaya-mountains/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/tours-in-upper-india-and-in-parts-of-the-himalaya-mountains/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/tours-in-upper-india-and-in-parts-of-the-himalaya-mountains/p5.jpg"
+ ],
+ "twenty-four-plates-illustrative-of-hindoo-and-european-manners-in-bengal": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/twenty-four-plates-illustrative-of-hindoo-and-european-manners-in-bengal/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/twenty-four-plates-illustrative-of-hindoo-and-european-manners-in-bengal/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/twenty-four-plates-illustrative-of-hindoo-and-european-manners-in-bengal/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/twenty-four-plates-illustrative-of-hindoo-and-european-manners-in-bengal/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/twenty-four-plates-illustrative-of-hindoo-and-european-manners-in-bengal/p5.jpg"
  ],
  "unknown-karakoram": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/unknown-karakoram/p1.jpg",
@@ -2308,12 +2350,5 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DB%8C%D9%88%D9%86%D8%B3-%D8%A8%D9%B9/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DB%8C%D9%88%D9%86%D8%B3-%D8%A8%D9%B9/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DB%8C%D9%88%D9%86%D8%B3-%D8%A8%D9%B9/p5.jpg"
- ],
- "the-gateway-to-the-sahara-observations-and-experiences-in-tripoli": [
-  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p1.jpg",
-  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p2.jpg",
-  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p3.jpg",
-  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p4.jpg",
-  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/the-gateway-to-the-sahara-observations-and-experiences-in-tripoli/p5.jpg"
  ]
 }
