@@ -1,11 +1,4 @@
 {
- "india-and-its-native-princes": [
-  "drawable:princes_preview_1",
-  "drawable:princes_preview_2",
-  "drawable:princes_preview_3",
-  "drawable:princes_preview_4",
-  "drawable:princes_preview_5"
- ],
  "a-brief-history-of-ancient-and-modern-india": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/a-brief-history-of-ancient-and-modern-india/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/a-brief-history-of-ancient-and-modern-india/p2.jpg",
@@ -264,6 +257,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india/p5.jpg"
+ ],
+ "india-and-its-native-princes": [
+  "drawable:princes_preview_1",
+  "drawable:princes_preview_2",
+  "drawable:princes_preview_3",
+  "drawable:princes_preview_4",
+  "drawable:princes_preview_5"
  ],
  "india-and-its-native-princes-travels-in-central-india-and-in-the-presidencies-of-bombay-and-bengal": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/india-and-its-native-princes-travels-in-central-india-and-in-the-presidencies-of-bombay-and-bengal/p1.jpg",
@@ -1490,6 +1490,20 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AD%DB%8C%D8%A7%D8%AA-%D8%AD%D8%B6%D8%B1%D8%AA-%D8%A7%D9%85%DB%8C%D8%B1-%D8%AE%D8%B3%D8%B1%D9%88/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AD%DB%8C%D8%A7%D8%AA-%D8%AD%D8%B6%D8%B1%D8%AA-%D8%A7%D9%85%DB%8C%D8%B1-%D8%AE%D8%B3%D8%B1%D9%88/p5.jpg"
  ],
+ "حیات-مسعود": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AD%DB%8C%D8%A7%D8%AA-%D9%85%D8%B3%D8%B9%D9%88%D8%AF/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AD%DB%8C%D8%A7%D8%AA-%D9%85%D8%B3%D8%B9%D9%88%D8%AF/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AD%DB%8C%D8%A7%D8%AA-%D9%85%D8%B3%D8%B9%D9%88%D8%AF/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AD%DB%8C%D8%A7%D8%AA-%D9%85%D8%B3%D8%B9%D9%88%D8%AF/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AD%DB%8C%D8%A7%D8%AA-%D9%85%D8%B3%D8%B9%D9%88%D8%AF/p5.jpg"
+ ],
+ "خالدہ-ادیب-خانم": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%A7%D8%AF%DB%8C%D8%A8-%D8%AE%D8%A7%D9%86%D9%85/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%A7%D8%AF%DB%8C%D8%A8-%D8%AE%D8%A7%D9%86%D9%85/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%A7%D8%AF%DB%8C%D8%A8-%D8%AE%D8%A7%D9%86%D9%85/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%A7%D8%AF%DB%8C%D8%A8-%D8%AE%D8%A7%D9%86%D9%85/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%A7%D8%AF%DB%8C%D8%A8-%D8%AE%D8%A7%D9%86%D9%85/p5.jpg"
+ ],
  "خالدہ-خانم-ادیب": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%AE%D8%A7%D9%86%D9%85-%D8%A7%D8%AF%DB%8C%D8%A8/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%AE%D8%A7%D9%86%D9%85-%D8%A7%D8%AF%DB%8C%D8%A8/p2.jpg",
@@ -1594,6 +1608,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%86%DB%8C%D8%A7-%D9%85%DB%8C%D8%B1%D8%A7-%DA%AF%D8%A7%D8%A6%D9%88%DA%BA/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%86%DB%8C%D8%A7-%D9%85%DB%8C%D8%B1%D8%A7-%DA%AF%D8%A7%D8%A6%D9%88%DA%BA/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%86%DB%8C%D8%A7-%D9%85%DB%8C%D8%B1%D8%A7-%DA%AF%D8%A7%D8%A6%D9%88%DA%BA/p5.jpg"
+ ],
+ "دور-حاضرہ-کی-سب-سے-بڑی-خاتون": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%88%D8%B1-%D8%AD%D8%A7%D8%B6%D8%B1%DB%81-%DA%A9%DB%8C-%D8%B3%D8%A8-%D8%B3%DB%92-%D8%A8%DA%91%DB%8C-%D8%AE%D8%A7%D8%AA%D9%88%D9%86/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%88%D8%B1-%D8%AD%D8%A7%D8%B6%D8%B1%DB%81-%DA%A9%DB%8C-%D8%B3%D8%A8-%D8%B3%DB%92-%D8%A8%DA%91%DB%8C-%D8%AE%D8%A7%D8%AA%D9%88%D9%86/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%88%D8%B1-%D8%AD%D8%A7%D8%B6%D8%B1%DB%81-%DA%A9%DB%8C-%D8%B3%D8%A8-%D8%B3%DB%92-%D8%A8%DA%91%DB%8C-%D8%AE%D8%A7%D8%AA%D9%88%D9%86/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%88%D8%B1-%D8%AD%D8%A7%D8%B6%D8%B1%DB%81-%DA%A9%DB%8C-%D8%B3%D8%A8-%D8%B3%DB%92-%D8%A8%DA%91%DB%8C-%D8%AE%D8%A7%D8%AA%D9%88%D9%86/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%D9%88%D8%B1-%D8%AD%D8%A7%D8%B6%D8%B1%DB%81-%DA%A9%DB%8C-%D8%B3%D8%A8-%D8%B3%DB%92-%D8%A8%DA%91%DB%8C-%D8%AE%D8%A7%D8%AA%D9%88%D9%86/p5.jpg"
  ],
  "دکن-کی-سیر": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%AF%DA%A9%D9%86-%DA%A9%DB%8C-%D8%B3%DB%8C%D8%B1/p1.jpg",
@@ -2001,12 +2022,33 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%AD%DB%8C%D8%A7%D8%AA-%D8%AE%D9%88%D8%A7%D8%AC%DB%81-%D8%AD%D8%B3%D9%86/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%AD%DB%8C%D8%A7%D8%AA-%D8%AE%D9%88%D8%A7%D8%AC%DB%81-%D8%AD%D8%B3%D9%86/p5.jpg"
  ],
+ "سوانح-خالدہ-خانم": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%AE%D8%A7%D9%86%D9%85/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%AE%D8%A7%D9%86%D9%85/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%AE%D8%A7%D9%86%D9%85/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%AE%D8%A7%D9%86%D9%85/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%AE%D8%A7%D9%84%D8%AF%DB%81-%D8%AE%D8%A7%D9%86%D9%85/p5.jpg"
+ ],
+ "سوانح-عمری-شاہ-جی-میاں-غلام-جیلانی-خان": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D8%B4%D8%A7%DB%81-%D8%AC%DB%8C-%D9%85%DB%8C%D8%A7%DA%BA-%D8%BA%D9%84%D8%A7%D9%85-%D8%AC%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AE%D8%A7%D9%86/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D8%B4%D8%A7%DB%81-%D8%AC%DB%8C-%D9%85%DB%8C%D8%A7%DA%BA-%D8%BA%D9%84%D8%A7%D9%85-%D8%AC%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AE%D8%A7%D9%86/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D8%B4%D8%A7%DB%81-%D8%AC%DB%8C-%D9%85%DB%8C%D8%A7%DA%BA-%D8%BA%D9%84%D8%A7%D9%85-%D8%AC%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AE%D8%A7%D9%86/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D8%B4%D8%A7%DB%81-%D8%AC%DB%8C-%D9%85%DB%8C%D8%A7%DA%BA-%D8%BA%D9%84%D8%A7%D9%85-%D8%AC%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AE%D8%A7%D9%86/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D8%B4%D8%A7%DB%81-%D8%AC%DB%8C-%D9%85%DB%8C%D8%A7%DA%BA-%D8%BA%D9%84%D8%A7%D9%85-%D8%AC%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AE%D8%A7%D9%86/p5.jpg"
+ ],
  "سوانح-عمری-لارڈ-رابرٹس": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%84%D8%A7%D8%B1%DA%88-%D8%B1%D8%A7%D8%A8%D8%B1%D9%B9%D8%B3/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%84%D8%A7%D8%B1%DA%88-%D8%B1%D8%A7%D8%A8%D8%B1%D9%B9%D8%B3/p2.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%84%D8%A7%D8%B1%DA%88-%D8%B1%D8%A7%D8%A8%D8%B1%D9%B9%D8%B3/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%84%D8%A7%D8%B1%DA%88-%D8%B1%D8%A7%D8%A8%D8%B1%D9%B9%D8%B3/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%84%D8%A7%D8%B1%DA%88-%D8%B1%D8%A7%D8%A8%D8%B1%D9%B9%D8%B3/p5.jpg"
+ ],
+ "سوانح-عمری-مولوی-سید-بدر-الحسن": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%85%D9%88%D9%84%D9%88%DB%8C-%D8%B3%DB%8C%D8%AF-%D8%A8%D8%AF%D8%B1-%D8%A7%D9%84%D8%AD%D8%B3%D9%86/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%85%D9%88%D9%84%D9%88%DB%8C-%D8%B3%DB%8C%D8%AF-%D8%A8%D8%AF%D8%B1-%D8%A7%D9%84%D8%AD%D8%B3%D9%86/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%85%D9%88%D9%84%D9%88%DB%8C-%D8%B3%DB%8C%D8%AF-%D8%A8%D8%AF%D8%B1-%D8%A7%D9%84%D8%AD%D8%B3%D9%86/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%85%D9%88%D9%84%D9%88%DB%8C-%D8%B3%DB%8C%D8%AF-%D8%A8%D8%AF%D8%B1-%D8%A7%D9%84%D8%AD%D8%B3%D9%86/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C-%D9%85%D9%88%D9%84%D9%88%DB%8C-%D8%B3%DB%8C%D8%AF-%D8%A8%D8%AF%D8%B1-%D8%A7%D9%84%D8%AD%D8%B3%D9%86/p5.jpg"
  ],
  "سوانح-فکر-تونسوی": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D9%81%DA%A9%D8%B1-%D8%AA%D9%88%D9%86%D8%B3%D9%88%DB%8C/p1.jpg",
@@ -2077,6 +2119,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A7%D9%85-%DA%A9%DB%8C-%D9%85%D9%86%DA%88%DB%8C%D8%B1-%D8%B3%DB%92/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A7%D9%85-%DA%A9%DB%8C-%D9%85%D9%86%DA%88%DB%8C%D8%B1-%D8%B3%DB%92/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A7%D9%85-%DA%A9%DB%8C-%D9%85%D9%86%DA%88%DB%8C%D8%B1-%D8%B3%DB%92/p5.jpg"
+ ],
+ "شبیہ-خاص-جمشید-بادشاہ": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A8%DB%8C%DB%81-%D8%AE%D8%A7%D8%B5-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A8%DB%8C%DB%81-%D8%AE%D8%A7%D8%B5-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A8%DB%8C%DB%81-%D8%AE%D8%A7%D8%B5-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A8%DB%8C%DB%81-%D8%AE%D8%A7%D8%B5-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D8%A8%DB%8C%DB%81-%D8%AE%D8%A7%D8%B5-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81/p5.jpg"
  ],
  "شفیق-الرحمن": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D8%B4%D9%81%DB%8C%D9%82-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86/p1.jpg",
@@ -2659,6 +2708,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%85%DB%8C%DA%88-%D9%85%DB%8C%DA%AF%D8%B2%DB%8C%D9%86/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%85%DB%8C%DA%88-%D9%85%DB%8C%DA%AF%D8%B2%DB%8C%D9%86/p5.jpg"
  ],
+ "میں-اور-میرے-اللہ-میاں": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%85%DB%8C%DA%BA-%D8%A7%D9%88%D8%B1-%D9%85%DB%8C%D8%B1%DB%92-%D8%A7%D9%84%D9%84%DB%81-%D9%85%DB%8C%D8%A7%DA%BA/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%85%DB%8C%DA%BA-%D8%A7%D9%88%D8%B1-%D9%85%DB%8C%D8%B1%DB%92-%D8%A7%D9%84%D9%84%DB%81-%D9%85%DB%8C%D8%A7%DA%BA/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%85%DB%8C%DA%BA-%D8%A7%D9%88%D8%B1-%D9%85%DB%8C%D8%B1%DB%92-%D8%A7%D9%84%D9%84%DB%81-%D9%85%DB%8C%D8%A7%DA%BA/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%85%DB%8C%DA%BA-%D8%A7%D9%88%D8%B1-%D9%85%DB%8C%D8%B1%DB%92-%D8%A7%D9%84%D9%84%DB%81-%D9%85%DB%8C%D8%A7%DA%BA/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%85%DB%8C%DA%BA-%D8%A7%D9%88%D8%B1-%D9%85%DB%8C%D8%B1%DB%92-%D8%A7%D9%84%D9%84%DB%81-%D9%85%DB%8C%D8%A7%DA%BA/p5.jpg"
+ ],
  "ناقابل-فراموش": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D8%A7%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4/p1.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D8%A7%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4/p2.jpg",
@@ -2700,6 +2756,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%DB%81%D8%A7%D8%AF%D8%B1-%DB%8C%D8%A7%D8%B1-%D8%AC%D9%86%DA%AF-%DA%A9%D8%A7-%D8%B3%D9%81%D8%B1%D9%86%D8%A7%D9%85%DB%81/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%DB%81%D8%A7%D8%AF%D8%B1-%DB%8C%D8%A7%D8%B1-%D8%AC%D9%86%DA%AF-%DA%A9%D8%A7-%D8%B3%D9%81%D8%B1%D9%86%D8%A7%D9%85%DB%81/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%DB%81%D8%A7%D8%AF%D8%B1-%DB%8C%D8%A7%D8%B1-%D8%AC%D9%86%DA%AF-%DA%A9%D8%A7-%D8%B3%D9%81%D8%B1%D9%86%D8%A7%D9%85%DB%81/p5.jpg"
+ ],
+ "نور-جہاں-بادشاہ-بیگم-کی-سوانح-عمری": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%B1-%D8%AC%DB%81%D8%A7%DA%BA-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81-%D8%A8%DB%8C%DA%AF%D9%85-%DA%A9%DB%8C-%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%B1-%D8%AC%DB%81%D8%A7%DA%BA-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81-%D8%A8%DB%8C%DA%AF%D9%85-%DA%A9%DB%8C-%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%B1-%D8%AC%DB%81%D8%A7%DA%BA-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81-%D8%A8%DB%8C%DA%AF%D9%85-%DA%A9%DB%8C-%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%B1-%D8%AC%DB%81%D8%A7%DA%BA-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81-%D8%A8%DB%8C%DA%AF%D9%85-%DA%A9%DB%8C-%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%D9%88%D8%B1-%D8%AC%DB%81%D8%A7%DA%BA-%D8%A8%D8%A7%D8%AF%D8%B4%D8%A7%DB%81-%D8%A8%DB%8C%DA%AF%D9%85-%DA%A9%DB%8C-%D8%B3%D9%88%D8%A7%D9%86%D8%AD-%D8%B9%D9%85%D8%B1%DB%8C/p5.jpg"
  ],
  "نیرنگی-بخت": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%D9%86%DB%8C%D8%B1%D9%86%DA%AF%DB%8C-%D8%A8%D8%AE%D8%AA/p1.jpg",
@@ -3043,6 +3106,13 @@
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%A7-%D9%82%D8%A7%D9%81%D9%84%DB%81-%D8%AC%D8%A7%D8%AA%D8%A7-%DB%81%DB%92-%D8%B4%D8%AE%D8%B5%DB%8C-%D8%AE%D8%A7%DA%A9%DB%92/p3.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%A7-%D9%82%D8%A7%D9%81%D9%84%DB%81-%D8%AC%D8%A7%D8%AA%D8%A7-%DB%81%DB%92-%D8%B4%D8%AE%D8%B5%DB%8C-%D8%AE%D8%A7%DA%A9%DB%92/p4.jpg",
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%A7-%D9%82%D8%A7%D9%81%D9%84%DB%81-%D8%AC%D8%A7%D8%AA%D8%A7-%DB%81%DB%92-%D8%B4%D8%AE%D8%B5%DB%8C-%D8%AE%D8%A7%DA%A9%DB%92/p5.jpg"
+ ],
+ "کیرم-سے-رشتہ": [
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%B1%D9%85-%D8%B3%DB%92-%D8%B1%D8%B4%D8%AA%DB%81/p1.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%B1%D9%85-%D8%B3%DB%92-%D8%B1%D8%B4%D8%AA%DB%81/p2.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%B1%D9%85-%D8%B3%DB%92-%D8%B1%D8%B4%D8%AA%DB%81/p3.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%B1%D9%85-%D8%B3%DB%92-%D8%B1%D8%B4%D8%AA%DB%81/p4.jpg",
+  "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D8%B1%D9%85-%D8%B3%DB%92-%D8%B1%D8%B4%D8%AA%DB%81/p5.jpg"
  ],
  "کیمیاگری": [
   "https://mubashir103-cyber.github.io/nadir-kitabein-previews/%DA%A9%DB%8C%D9%85%DB%8C%D8%A7%DA%AF%D8%B1%DB%8C/p1.jpg",
